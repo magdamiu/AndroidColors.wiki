@@ -1,7 +1,7 @@
 * Client
-1. Jobs
-1. Candiates
-1. Shortlisting
-1. Comms/Notification
+1. [[https://www.google.com/][Jobs]]
+1. [[https://www.google.com/][Candidates]]
+1. [[https://www.google.com/][Shortlisting]]
+1. [[https://www.google.com/][Comms/Notification]]
 * Admin
 * Supplier

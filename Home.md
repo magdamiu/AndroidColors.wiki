@@ -4,4 +4,4 @@
 
 In order to have a transparent background, but not fully transparent, you should compute the hex number assigned to the desired percent of transparency in the alpha channel.
 
-This is a link to [other](https://github.com/magdamiu/AndroidColors/wiki/Example-1) .
+ 
